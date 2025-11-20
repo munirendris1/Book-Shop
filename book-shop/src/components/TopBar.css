@@ -1,0 +1,39 @@
+.topbar {
+  background: white;
+  padding: 15px 20px;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+  border-radius: 8px;
+  margin-bottom: 20px;
+}
+
+.search-input {
+  padding: 10px;
+  border-radius: 6px;
+  border: 1px solid #aaa;
+  width: 100%;
+}
+
+.topbar-categories {
+  display: flex;
+  gap: 10px;
+  flex-wrap: wrap;
+}
+
+.category-btn {
+  padding: 10px 15px;
+  border: none;
+  border-radius: 6px;
+  background: #eee;
+  cursor: pointer;
+}
+
+.category-btn:hover {
+  background: #ddd;
+}
+
+.category-btn.active {
+  background: #007bff;
+  color: white;
+}
